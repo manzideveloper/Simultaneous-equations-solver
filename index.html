@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simultaneous Equations — Elimination / Substitution / Comparison</title>
+ <link rel="stylesheet" href="equaton.css">
+ <script src="equation.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div><h2 style="color: #60a5fa;"><i><u><b>manzi charles developer</b></u></i></h2>
+        <h1>Simultaneous equations solver</h1>
+        <p class="lead">Enter two linear equations in the form <code>ax + by = c</code>. See steps for Elimination, Substitution and Comparison.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <label>Equation 1 (a₁x + b₁y = c₁)</label>
+        <div class="eq">
+          <input id="a1" type="number" value="2" step="1" />
+          <span class="coeff">x +</span>
+          <input id="b1" type="number" value="3" step="1" />
+          <span class="coeff">y =</span>
+          <input id="c1" type="number" value="13" step="1" />
+        </div>
+
+        <label>Equation 2 (a₂x + b₂y = c₂)</label>
+        <div class="eq">
+          <input id="a2" type="number" value="3" step="1" />
+          <span class="coeff">x +</span>
+          <input id="b2" type="number" value="-1" step="1" />
+          <span class="coeff">y =</span>
+          <input id="c2" type="number" value="5" step="1" />
+        </div>
+
+        <div style="margin-top:12px" class="row">
+          <button id="solveBtn" class="btn">Solve & Show Steps</button>
+          <button id="swapBtn" class="btn secondary">Swap equations</button>
+          <button id="clearBtn" class="btn secondary">Reset</button>
+        </div>
+
+        <div class="methods">
+          <label style="font-size:13px;color:var(--muted);margin-top:6px">Methods shown: Elimination · Substitution · Comparison</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="output" id="output">
+          <div class="section">
+            <h3>Result</h3>
+            <div id="resultArea" class="result">No solution yet — enter coefficients and press <strong>Solve</strong>.</div>
+          </div>
+
+          <div class="section">
+            <h3>Elimination method (step-by-step)</h3>
+            <div id="eliminationSteps"></div>
+          </div>
+
+          <div class="section">
+            <h3>Substitution method (step-by-step)</h3>
+            <div id="substitutionSteps"></div>
+          </div>
+
+          <div class="section">
+            <h3>Comparison method (step-by-step)</h3>
+            <div id="comparisonSteps"></div>
+          </div>
+
+          <small class="hint">This solver works for two linear equations with two variables. It will also detect parallel (no solution) and infinite-solution (same equation) cases.</small>
+        </div>
+      </div>
+    </div>
+
+    <footer>Tip: use integer coefficients for clean step display.</footer>
+  </div>
+
+ 
+</body>
+</html>
